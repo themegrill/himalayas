@@ -18,7 +18,7 @@
     "grunt-contrib-jshint": "~1.0.0",
     "grunt-wp-i18n": "~0.5.4",
     "gulp": "^4.0.2",
-    "gulp-rtlcss": "^1.4.1"
+    "gulp-rtlcss": "^2.0.0"
   },
   "engines": {
     "node": ">=0.8.0",
